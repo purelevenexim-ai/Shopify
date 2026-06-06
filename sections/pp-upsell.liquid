@@ -3,8 +3,6 @@
   Product-specific pairings using existing hero-upsell-strip snippet
 {% endcomment %}
 
-{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
-
 {%- capture pp_upsell_content -%}
   {% render 'product-hero-upsell-strip', product: product, section: section %}
 {%- endcapture -%}
@@ -23,10 +21,6 @@
   "tag": "section",
   "class": "pp-upsell-strip",
   "settings": [],
-  "presets": [
-    {
-      "name": "PP — Upsell Strip"
-    }
-  ]
+  "presets": [{ "name": "PP — Upsell Strip" }]
 }
 {% endschema %}

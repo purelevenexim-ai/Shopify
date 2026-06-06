@@ -3,25 +3,13 @@
   Full-width lifestyle/atmosphere image with optional text overlay
 {% endcomment %}
 
-{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
-
 {%- if section.settings.image != blank -%}
-<style>
-  .ppv2-img-{{ section.id }} {
-    background: url('{{ section.settings.image | image_url: width: 1600 }}') center/cover no-repeat;
-  }
-</style>
-{%- endif -%}
-
-<div class="ppv2-img-break{% if section.settings.image != blank %} ppv2-img-{{ section.id }}{% endif %}" style="{% if section.settings.image == blank %}background:#E8E0D5;{% endif %}">
-  {%- if section.settings.image != blank -%}
-    {{ section.settings.image | image_url: width: 1600 | image_tag:
-      loading: 'lazy',
-      widths: '800, 1200, 1600',
-      sizes: '100vw'
-    }}
-  {%- endif -%}
-
+<div class="ppv2-img-break">
+  {{ section.settings.image | image_url: width: 1600 | image_tag:
+    loading: 'lazy',
+    widths: '800, 1200, 1600',
+    sizes: '100vw'
+  }}
   {%- if section.settings.heading != blank or section.settings.text != blank -%}
     <div class="ppv2-img-overlay">
       <div class="ppv2-img-text">
@@ -35,6 +23,7 @@
     </div>
   {%- endif -%}
 </div>
+{%- endif -%}
 
 {% schema %}
 {
@@ -42,26 +31,10 @@
   "tag": "section",
   "class": "pp-image-break",
   "settings": [
-    {
-      "type": "image_picker",
-      "id": "image",
-      "label": "Image"
-    },
-    {
-      "type": "text",
-      "id": "heading",
-      "label": "Heading text"
-    },
-    {
-      "type": "text",
-      "id": "text",
-      "label": "Subtext"
-    }
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "heading", "label": "Heading text" },
+    { "type": "text", "id": "text", "label": "Subtext" }
   ],
-  "presets": [
-    {
-      "name": "PP — Image Break"
-    }
-  ]
+  "presets": [{ "name": "PP — Image Break" }]
 }
 {% endschema %}

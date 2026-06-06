@@ -3,8 +3,6 @@
   1 pack / sweet spot / fast lane
 {% endcomment %}
 
-{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
-
 {%- assign current_price = product.selected_or_first_available_variant.price | default: product.price -%}
 {%- assign free_shipping_threshold = 64900 -%}
 {%- assign packs_float = free_shipping_threshold | times: 1.0 | divided_by: current_price -%}
@@ -18,7 +16,6 @@
     <p class="ppv2-label">Pricing</p>
     <h2 class="ppv2-heading">Choose your quantity</h2>
     <p class="ppv2-sub">The more you buy, the more you save. Free shipping on orders above ₹649.</p>
-
     <div class="ppv2-offers">
       <div class="ppv2-offer">
         <p class="ppv2-offer__name">Starter</p>
@@ -46,10 +43,6 @@
   "tag": "section",
   "class": "pp-offer-ladder",
   "settings": [],
-  "presets": [
-    {
-      "name": "PP — Offer Ladder"
-    }
-  ]
+  "presets": [{ "name": "PP — Offer Ladder" }]
 }
 {% endschema %}

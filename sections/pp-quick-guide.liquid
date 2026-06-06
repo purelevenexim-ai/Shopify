@@ -3,8 +3,6 @@
   Renders the existing product-quick-guide-content snippet in a clean wrapper
 {% endcomment %}
 
-{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
-
 {%- capture pp_guide_content -%}
   {% render 'product-quick-guide-content', product_handle: product.handle, section_id: section.id, block_id: 0 %}
 {%- endcapture -%}
@@ -23,10 +21,6 @@
   "tag": "section",
   "class": "pp-quick-guide",
   "settings": [],
-  "presets": [
-    {
-      "name": "PP — Quick Guide"
-    }
-  ]
+  "presets": [{ "name": "PP — Quick Guide" }]
 }
 {% endschema %}
