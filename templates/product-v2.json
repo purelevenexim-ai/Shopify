@@ -3,61 +3,25 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "title": {
-          "type": "title",
-          "settings": {}
-        },
-        "price": {
-          "type": "price",
-          "settings": {}
-        },
+        "title": { "type": "title", "settings": {} },
+        "price": { "type": "price", "settings": {} },
         "inventory": {
           "type": "inventory",
-          "settings": {
-            "text_style": "subtitle",
-            "inventory_threshold": 8,
-            "show_inventory_quantity": false
-          }
+          "settings": { "text_style": "subtitle", "inventory_threshold": 8, "show_inventory_quantity": false }
         },
         "variant_picker": {
           "type": "variant_picker",
-          "settings": {
-            "picker_type": "dropdown",
-            "swatch_shape": "circle"
-          }
+          "settings": { "picker_type": "dropdown", "swatch_shape": "circle" }
         },
-        "quantity_selector": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
+        "quantity_selector": { "type": "quantity_selector", "settings": {} },
         "buy_buttons": {
           "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
+          "settings": { "show_dynamic_checkout": true, "show_gift_card_recipient": true }
         },
-        "description": {
-          "type": "description",
-          "settings": {}
-        },
-        "share": {
-          "type": "share",
-          "settings": {
-            "share_label": "Share with loved ones :)"
-          }
-        }
+        "description": { "type": "description", "settings": {} },
+        "share": { "type": "share", "settings": { "share_label": "Share with loved ones :)" } }
       },
-      "block_order": [
-        "title",
-        "price",
-        "inventory",
-        "variant_picker",
-        "quantity_selector",
-        "buy_buttons",
-        "description",
-        "share"
-      ],
+      "block_order": ["title", "price", "inventory", "variant_picker", "quantity_selector", "buy_buttons", "description", "share"],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
@@ -74,14 +38,8 @@
         "padding_bottom": 0
       }
     },
-    "offer-ladder": {
-      "type": "pp-offer-ladder",
-      "settings": {}
-    },
-    "upsell": {
-      "type": "pp-upsell",
-      "settings": {}
-    },
+    "offer-ladder": { "type": "pp-offer-ladder", "settings": {} },
+    "upsell": { "type": "pp-upsell", "settings": {} },
     "image-break-1": {
       "type": "pp-image-break",
       "settings": {
@@ -91,11 +49,7 @@
     },
     "dossier": {
       "type": "product-dossier",
-      "settings": {
-        "color_scheme": "scheme-1",
-        "padding_top": 24,
-        "padding_bottom": 24
-      }
+      "settings": { "color_scheme": "scheme-1", "padding_top": 24, "padding_bottom": 24 }
     },
     "image-break-2": {
       "type": "pp-image-break",
@@ -104,10 +58,7 @@
         "text": "We inspect every pod for size, colour, and aroma integrity."
       }
     },
-    "quick-guide": {
-      "type": "pp-quick-guide",
-      "settings": {}
-    },
+    "quick-guide": { "type": "pp-quick-guide", "settings": {} },
     "image-break-3": {
       "type": "pp-image-break",
       "settings": {
@@ -134,7 +85,7 @@
       "type": "pp-image-break",
       "settings": {
         "heading": "Sealed fresh. Delivered direct.",
-        "text": "Our pouches lock in aroma from the moment they re packed."
+        "text": "Our pouches lock in aroma from the moment they are packed."
       }
     },
     "faq": {
