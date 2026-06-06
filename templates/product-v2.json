@@ -1,0 +1,198 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "inventory": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "subtitle",
+            "inventory_threshold": 8,
+            "show_inventory_quantity": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share with loved ones :)"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "inventory",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "offer-ladder": {
+      "type": "pp-offer-ladder",
+      "settings": {}
+    },
+    "upsell": {
+      "type": "pp-upsell",
+      "settings": {}
+    },
+    "image-break-1": {
+      "type": "pp-image-break",
+      "settings": {
+        "heading": "Handpicked from Idukki Highlands",
+        "text": "Our spices grow at 1,000+ metres altitude in the Western Ghats."
+      }
+    },
+    "dossier": {
+      "type": "product-dossier",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image-break-2": {
+      "type": "pp-image-break",
+      "settings": {
+        "heading": "Every batch is hand-sorted",
+        "text": "We inspect every pod for size, colour, and aroma integrity."
+      }
+    },
+    "quick-guide": {
+      "type": "pp-quick-guide",
+      "settings": {}
+    },
+    "image-break-3": {
+      "type": "pp-image-break",
+      "settings": {
+        "heading": "From our farm to your kitchen",
+        "text": "Crack a pod. Smell the difference."
+      }
+    },
+    "comparison": {
+      "type": "product-comparison",
+      "settings": {
+        "eyebrow": "Why compare",
+        "heading": "How this product compares",
+        "intro": "<p>Add source, process, quality, and use-case differences here.</p>",
+        "heading_size": "h2",
+        "pureleven_label": "Pureleven",
+        "market_label": "Generic market",
+        "footer_note": "",
+        "color_scheme": "scheme-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "image-break-4": {
+      "type": "pp-image-break",
+      "settings": {
+        "heading": "Sealed fresh. Delivered direct.",
+        "text": "Our pouches lock in aroma from the moment they re packed."
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "settings": {
+        "eyebrow": "Questions answered",
+        "heading": "Product FAQs",
+        "intro": "<p>Add direct-answer FAQ items here for SEO, AEO, and customer confidence.</p>",
+        "heading_size": "h2",
+        "open_first_item": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "related": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Related products",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 24,
+        "padding_bottom": 28
+      }
+    },
+    "articles": {
+      "type": "product-related-articles",
+      "settings": {
+        "heading": "Read before you buy",
+        "intro": "Support the purchase decision with related guides.",
+        "heading_size": "h2",
+        "color_scheme": "scheme-1",
+        "padding_top": 8,
+        "padding_bottom": 24
+      }
+    }
+  },
+  "order": [
+    "main",
+    "offer-ladder",
+    "upsell",
+    "image-break-1",
+    "dossier",
+    "image-break-2",
+    "quick-guide",
+    "image-break-3",
+    "comparison",
+    "image-break-4",
+    "faq",
+    "related",
+    "articles"
+  ]
+}

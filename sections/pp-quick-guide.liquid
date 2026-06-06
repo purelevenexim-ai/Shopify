@@ -1,0 +1,32 @@
+{% comment %}
+  Pureleven — Quick Guide Section
+  Renders the existing product-quick-guide-content snippet in a clean wrapper
+{% endcomment %}
+
+{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
+
+{%- capture pp_guide_content -%}
+  {% render 'product-quick-guide-content', product_handle: product.handle, section_id: section.id, block_id: 0 %}
+{%- endcapture -%}
+
+{%- if pp_guide_content != blank -%}
+  <div class="ppv2-section ppv2-section--white">
+    <div class="ppv2-wrap">
+      {{ pp_guide_content }}
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "PP — Quick Guide",
+  "tag": "section",
+  "class": "pp-quick-guide",
+  "settings": [],
+  "presets": [
+    {
+      "name": "PP — Quick Guide"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,55 @@
+{% comment %}
+  Pureleven — Offer Ladder Section
+  1 pack / sweet spot / fast lane
+{% endcomment %}
+
+{{ 'product-page-v2.css' | asset_url | stylesheet_tag }}
+
+{%- assign current_price = product.selected_or_first_available_variant.price | default: product.price -%}
+{%- assign free_shipping_threshold = 64900 -%}
+{%- assign packs_float = free_shipping_threshold | times: 1.0 | divided_by: current_price -%}
+{%- assign packs_for_free_shipping = packs_float | ceil -%}
+{%- if packs_for_free_shipping < 1 -%}
+  {%- assign packs_for_free_shipping = 1 -%}
+{%- endif -%}
+
+<div class="ppv2-section ppv2-section--warm">
+  <div class="ppv2-wrap">
+    <p class="ppv2-label">Pricing</p>
+    <h2 class="ppv2-heading">Choose your quantity</h2>
+    <p class="ppv2-sub">The more you buy, the more you save. Free shipping on orders above ₹649.</p>
+
+    <div class="ppv2-offers">
+      <div class="ppv2-offer">
+        <p class="ppv2-offer__name">Starter</p>
+        <h3 class="ppv2-offer__title">1 Pack</h3>
+        <p class="ppv2-offer__desc">Perfect for trial. Get a feel for the quality before committing to more.</p>
+      </div>
+      <div class="ppv2-offer ppv2-offer--best">
+        <span class="ppv2-offer__badge">★ Best Value</span>
+        <p class="ppv2-offer__name">Sweet Spot</p>
+        <h3 class="ppv2-offer__title">{{ packs_for_free_shipping }} Pack{% if packs_for_free_shipping > 1 %}s{% endif %}</h3>
+        <p class="ppv2-offer__desc">Cross the free-shipping threshold. Better value per gram.</p>
+      </div>
+      <div class="ppv2-offer">
+        <p class="ppv2-offer__name">Fast Lane</p>
+        <h3 class="ppv2-offer__title">Combo Pack</h3>
+        <p class="ppv2-offer__desc">Get cardamom + black pepper + clove in one bundle. Save more.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PP — Offer Ladder",
+  "tag": "section",
+  "class": "pp-offer-ladder",
+  "settings": [],
+  "presets": [
+    {
+      "name": "PP — Offer Ladder"
+    }
+  ]
+}
+{% endschema %}
